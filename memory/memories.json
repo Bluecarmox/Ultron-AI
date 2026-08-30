@@ -1,0 +1,17 @@
+{
+    "user_facts": [],
+    "session_count": 3,
+    "important_topics": [],
+    "events": [],
+    "autonomous_thoughts": [],
+    "session_history": [
+        {
+            "session": 2,
+            "started": "2026-08-30T15:08:27"
+        },
+        {
+            "session": 3,
+            "started": "2026-08-30T15:10:46"
+        }
+    ]
+}
